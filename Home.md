@@ -1,1 +1,1 @@
-Welcome to the Cursed-Language wiki!
+Welcome to the Ｃｕｒｓｅｄ wiki!
